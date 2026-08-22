@@ -1,0 +1,5 @@
+Lancement du projet symfony:
+-Se rendre dans le dossier ou il y a le projet symfony
+-npm run dev
+-symfony server:start
+-se rendre dans http://127.0.0.1:8000/students
